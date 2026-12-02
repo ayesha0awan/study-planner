@@ -21,6 +21,9 @@ function SessionCard({ session, onToggleDone, onDelete }) {
         >
           {session.done ? 'Mark Undone' : 'Mark Done'}
         </button>
+        <Link to={`/session/${session.id}`} className="btn" style={{ textDecoration: 'none' }}>
+          Edit
+        </Link>
         <button className="btn danger" onClick={() => onDelete(session.id)}>
           Delete
         </button>
